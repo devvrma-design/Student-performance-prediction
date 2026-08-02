@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Prediction</title>
+</head>
+
+<body>
+
+<h1>Student Performance Prediction System</h1>
+
+<form action="/predict" method="post">
+
+<label>Study Time</label><br>
+<input type="number" name="studytime" required><br><br>
+
+<label>Failures</label><br>
+<input type="number" name="failures" required><br><br>
+
+<label>Absences</label><br>
+<input type="number" name="absences" required><br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
